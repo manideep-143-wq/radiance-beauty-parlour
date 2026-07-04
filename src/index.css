@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fff5f7, #ffe4ec);
+    color: #333;
+}
+
+/* Elegant card style */
+.card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(212, 175, 140, 0.2);
+    padding: 20px;
+}
+
+/* Gold accents */
+.gold-text {
+    color: #d4af8c;
+}
+
+.button-premium {
+    background: linear-gradient(45deg, #d4af8c, #f7d9c4);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}

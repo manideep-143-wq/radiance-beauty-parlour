@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Radiance Beauty Parlour icon">
+  <defs>
+    <linearGradient id="roseGold" x1="9" x2="55" y1="7" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff0f5"/>
+      <stop offset="0.45" stop-color="#ec4899"/>
+      <stop offset="1" stop-color="#d4af8c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="30%" cy="22%" r="70%">
+      <stop stop-color="#fff7ed"/>
+      <stop offset="1" stop-color="#7f1d3a"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#glow)"/>
+  <path d="M20 47V17h14c7 0 12 4 12 10 0 4-2 7-6 9l8 11H37l-7-10h-2v10H20Zm8-17h5c3 0 5-1 5-4s-2-4-5-4h-5v8Z" fill="url(#roseGold)"/>
+  <path d="M48 11l2 6 6 2-6 2-2 6-2-6-6-2 6-2 2-6Z" fill="#ffe8a3"/>
+  <path d="M15 41c8 8 23 9 34 0" fill="none" stroke="#ffe8a3" stroke-width="3" stroke-linecap="round"/>
+</svg>
